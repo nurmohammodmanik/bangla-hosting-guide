@@ -37,4 +37,4 @@ MIT License — যে কেউ ফ্রি ব্যবহার, শেয�
 
 ---
 
-তৈরি করেছেন: **Nur Mohammod Manik** — CEO, [19 IO HOST](https://19iohost.com) (ওয়েব হোস্টিং ও ডোমেইন সার্ভিস, বাংলাদেশ)
+তৈরি করেছেন: **Nur Mohammod Manik** — CEO, [19IO.COM](https://19io.com) (ওয়েব হোস্টিং ও ডোমেইন সার্ভিস, বাংলাদেশ)
